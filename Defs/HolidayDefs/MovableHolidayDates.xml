@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DualSeasons.MovableHolidayDatesDef>
+    <defName>ChineseNewYearDates</defName>
+    <dates>
+      <li>2027-02-06</li>
+      <li>2028-01-26</li>
+      <li>2029-02-13</li>
+      <li>2030-02-03</li>
+      <li>2031-01-23</li>
+      <li>2032-02-11</li>
+      <li>2033-01-31</li>
+      <li>2034-02-19</li>
+      <li>2035-02-08</li>
+      <li>2036-01-28</li>
+    </dates>
+  </DualSeasons.MovableHolidayDatesDef>
+
+  <DualSeasons.MovableHolidayDatesDef>
+    <defName>EasterDates</defName>
+    <dates>
+      <li>2027-03-28</li>
+      <li>2028-04-16</li>
+      <li>2029-04-01</li>
+      <li>2030-04-21</li>
+      <li>2031-04-13</li>
+      <li>2032-03-28</li>
+      <li>2033-04-17</li>
+      <li>2034-04-09</li>
+      <li>2035-03-25</li>
+      <li>2036-04-13</li>
+    </dates>
+  </DualSeasons.MovableHolidayDatesDef>
+</Defs>

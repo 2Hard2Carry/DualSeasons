@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GameConditionDef>
+    <defName>DualSeasons_FestiveMood</defName>
+    <conditionClass>DualSeasons.GameCondition_FestiveMood</conditionClass>
+    <label>festive spirit</label>
+    <description>A warm, celebratory atmosphere lifts the spirits of every colonist regardless of gender.</description>
+    <endMessage>The festive spirit is fading.</endMessage>
+    <canBePermanent>false</canBePermanent>
+    <natural>false</natural>
+    <canAffectAllPlanetLayers>true</canAffectAllPlanetLayers>
+  </GameConditionDef>
+</Defs>

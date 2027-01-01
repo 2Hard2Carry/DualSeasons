@@ -1,0 +1,25 @@
+# Build & IDE
+Source/bin/
+Source/obj/
+Assemblies/*.pdb
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Local master assets
+Assets/
+*_Master.png
+
+# Accidental downloads & archives
+*.exe
+*.msi
+*.zip
+*.rar
+*.7z
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store

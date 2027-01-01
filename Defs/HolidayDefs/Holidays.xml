@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 1. New Year (01-01 | 6 Decembary) -->
+  <DualSeasons.HolidayDef>
+    <defName>Holiday_NewYear</defName>
+    <label>New Year</label>
+    <description>A festive toast to mark the turning of the real-world calendar. Drops one festive drink per colonist (wine if Vanilla Factions Expanded - Medieval / Medieval 2 is active, otherwise beer) and grants a one-day colony-wide festive mood.</description>
+    <gameQuadrum>Decembary</gameQuadrum>
+    <gameDay>6</gameDay>
+    <realDateType>Fixed</realDateType>
+    <realMonth>1</realMonth>
+    <realDay>1</realDay>
+    <defaultEnabled>true</defaultEnabled>
+    <workerClass>DualSeasons.HolidayWorker_NewYear</workerClass>
+    <summaryKey>DualSeasons_Summary_NewYear</summaryKey>
+    <sortOrder>10</sortOrder>
+    <iconPath>UI/Icons/Holidays/Holiday_NewYear</iconPath>
+    <accentColor>(1.0, 0.90, 0.55)</accentColor>
+    <shortLabel>NY</shortLabel>
+  </DualSeasons.HolidayDef>
+
+  <!-- 2. Valentine's Day (02-14 | 13 Decembary) -->
+  <DualSeasons.HolidayDef>
+    <defName>Holiday_Valentines</defName>
+    <label>Valentine's Day</label>
+    <description>A sweet celebration of companionship. Delivers chocolate for every colonist (extra for lovers and spouses) and grants a one-day festive mood.</description>
+    <gameQuadrum>Decembary</gameQuadrum>
+    <gameDay>13</gameDay>
+    <realDateType>Fixed</realDateType>
+    <realMonth>2</realMonth>
+    <realDay>14</realDay>
+    <defaultEnabled>true</defaultEnabled>
+    <workerClass>DualSeasons.HolidayWorker_Valentines</workerClass>
+    <summaryKey>DualSeasons_Summary_Valentines</summaryKey>
+    <sortOrder>20</sortOrder>
+    <iconPath>UI/Icons/Holidays/Holiday_Valentines</iconPath>
+    <accentColor>(0.95, 0.45, 0.55)</accentColor>
+    <shortLabel>VAL</shortLabel>
+  </DualSeasons.HolidayDef>
+
+  <!-- 3. St. Patrick's Day (03-17 | 3 Aprimay) -->
+  <DualSeasons.HolidayDef>
+    <defName>Holiday_StPatricks</defName>
+    <label>St. Patrick's Day</label>
+    <description>A lone friendly brewer dressed in green arrives carrying plenty of beer (and wine if VFE - Medieval / Medieval 2 is loaded). Falls back to a small beer drop pod if no friendly faction exists.</description>
+    <gameQuadrum>Aprimay</gameQuadrum>
+    <gameDay>3</gameDay>
+    <realDateType>Fixed</realDateType>
+    <realMonth>3</realMonth>
+    <realDay>17</realDay>
+    <defaultEnabled>true</defaultEnabled>
+    <workerClass>DualSeasons.HolidayWorker_StPatricks</workerClass>
+    <summaryKey>DualSeasons_Summary_StPatricks</summaryKey>
+    <sortOrder>30</sortOrder>
+    <iconPath>UI/Icons/Holidays/Holiday_StPatricks</iconPath>
+    <accentColor>(0.35, 0.85, 0.40)</accentColor>
+    <shortLabel>STP</shortLabel>
+  </DualSeasons.HolidayDef>
+
+  <!-- 4. Easter (EasterDates XML + Computus fallback | 5 Aprimay) -->
+  <DualSeasons.HolidayDef>
+    <defName>Holiday_Easter</defName>
+    <label>Easter</label>
+    <description>Drops one chocolate per colonist in grouped pods. Optionally brings a couple of wild hares hopping in near the map edge.</description>
+    <gameQuadrum>Aprimay</gameQuadrum>
+    <gameDay>5</gameDay>
+    <realDateType>MovableXml</realDateType>
+    <movableDatesDefName>EasterDates</movableDatesDefName>
+    <useComputusFallback>true</useComputusFallback>
+    <defaultEnabled>true</defaultEnabled>
+    <workerClass>DualSeasons.HolidayWorker_Easter</workerClass>
+    <summaryKey>DualSeasons_Summary_Easter</summaryKey>
+    <sortOrder>40</sortOrder>
+    <iconPath>UI/Icons/Holidays/Holiday_Easter</iconPath>
+    <accentColor>(0.85, 0.72, 1.0)</accentColor>
+    <shortLabel>EAS</shortLabel>
+  </DualSeasons.HolidayDef>
+
+  <!-- 5. April Fools (04-01 | 6 Aprimay) -->
+  <DualSeasons.HolidayDef>
+    <defName>Holiday_AprilFools</defName>
+    <label>April Fools</label>
+    <description>Triggers a dramatic red threat alarm warning of an enormous imminent raid, spawning zero enemies. A few hours later, a follow-up letter reveals they got tired of waiting and left.</description>
+    <gameQuadrum>Aprimay</gameQuadrum>
+    <gameDay>6</gameDay>
+    <realDateType>Fixed</realDateType>
+    <realMonth>4</realMonth>
+    <realDay>1</realDay>
+    <defaultEnabled>true</defaultEnabled>
+    <workerClass>DualSeasons.HolidayWorker_AprilFools</workerClass>
+    <summaryKey>DualSeasons_Summary_AprilFools</summaryKey>
+    <sortOrder>50</sortOrder>
+    <iconPath>UI/Icons/Holidays/Holiday_AprilFools</iconPath>
+    <accentColor>(1.0, 0.45, 0.35)</accentColor>
+    <shortLabel>AF</shortLabel>
+  </DualSeasons.HolidayDef>
+
+  <!-- 6. Summer Solstice (06-21 | 4 Jugust) -->
+  <DualSeasons.HolidayDef>
+    <defName>Holiday_SummerSolstice</defName>
+    <label>Summer Solstice</label>
+    <description>A warm day of long sunlight that lifts everyone's spirits with a one-day festive mood condition.</description>
+    <gameQuadrum>Jugust</gameQuadrum>
+    <gameDay>4</gameDay>
+    <realDateType>Fixed</realDateType>
+    <realMonth>6</realMonth>
+    <realDay>21</realDay>
+    <defaultEnabled>true</defaultEnabled>
+    <workerClass>DualSeasons.HolidayWorker_SummerSolstice</workerClass>
+    <summaryKey>DualSeasons_Summary_SummerSolstice</summaryKey>
+    <sortOrder>60</sortOrder>
+    <iconPath>UI/Icons/Holidays/Holiday_SummerSolstice</iconPath>
+    <accentColor>(1.0, 0.80, 0.25)</accentColor>
+    <shortLabel>SOL</shortLabel>
+  </DualSeasons.HolidayDef>
+
+  <!-- 7. Halloween (10-31 | 11 Septober) -->
+  <DualSeasons.HolidayDef>
+    <defName>Holiday_Halloween</defName>
+    <label>Halloween</label>
+    <description>Brings an eerie mist. With Anomaly active, launches a threat-scaled Shambler assault with a configurable entity cap (and optional deferral when another hostile threat is active). Without Anomaly, triggers a configurable Trick or Treat event.</description>
+    <gameQuadrum>Septober</gameQuadrum>
+    <gameDay>11</gameDay>
+    <realDateType>Fixed</realDateType>
+    <realMonth>10</realMonth>
+    <realDay>31</realDay>
+    <defaultEnabled>true</defaultEnabled>
+    <workerClass>DualSeasons.HolidayWorker_Halloween</workerClass>
+    <summaryKey>DualSeasons_Summary_Halloween</summaryKey>
+    <sortOrder>70</sortOrder>
+    <iconPath>UI/Icons/Holidays/Holiday_Halloween</iconPath>
+    <accentColor>(1.0, 0.55, 0.15)</accentColor>
+    <shortLabel>HAL</shortLabel>
+  </DualSeasons.HolidayDef>
+
+  <!-- 8. Thanksgiving (4th Thursday of Nov | 15 Septober) -->
+  <DualSeasons.HolidayDef>
+    <defName>Holiday_Thanksgiving</defName>
+    <label>Thanksgiving</label>
+    <description>A flock of turkeys appears on the map, scaled by colonist count up to a configurable cap. Can be calm wild birds (default) or a mild manhunter flock ("Revenge of the Turkeys").</description>
+    <gameQuadrum>Septober</gameQuadrum>
+    <gameDay>15</gameDay>
+    <realDateType>Thanksgiving</realDateType>
+    <defaultEnabled>true</defaultEnabled>
+    <workerClass>DualSeasons.HolidayWorker_Thanksgiving</workerClass>
+    <summaryKey>DualSeasons_Summary_Thanksgiving</summaryKey>
+    <sortOrder>80</sortOrder>
+    <iconPath>UI/Icons/Holidays/Holiday_Thanksgiving</iconPath>
+    <accentColor>(0.85, 0.58, 0.28)</accentColor>
+    <shortLabel>THK</shortLabel>
+  </DualSeasons.HolidayDef>
+
+  <!-- 9. Christmas (12-25 | 5 Decembary) -->
+  <DualSeasons.HolidayDef>
+    <defName>Holiday_Christmas</defName>
+    <label>Christmas</label>
+    <description>Delivers useful colony gifts budgeted at 1% of total colony wealth (with configurable per-colonist and total caps), a playful lump of steel/coal for Pyromaniac or Bloodlust colonists, and a one-day festive mood.</description>
+    <gameQuadrum>Decembary</gameQuadrum>
+    <gameDay>5</gameDay>
+    <realDateType>Fixed</realDateType>
+    <realMonth>12</realMonth>
+    <realDay>25</realDay>
+    <defaultEnabled>true</defaultEnabled>
+    <workerClass>DualSeasons.HolidayWorker_Christmas</workerClass>
+    <summaryKey>DualSeasons_Summary_Christmas</summaryKey>
+    <sortOrder>90</sortOrder>
+    <iconPath>UI/Icons/Holidays/Holiday_Christmas</iconPath>
+    <accentColor>(0.60, 0.88, 1.0)</accentColor>
+    <shortLabel>XMS</shortLabel>
+  </DualSeasons.HolidayDef>
+
+  <!-- 10. Chinese New Year (ChineseNewYearDates XML | 12 Decembary, optional OFF by default) -->
+  <DualSeasons.HolidayDef>
+    <defName>Holiday_ChineseNewYear</defName>
+    <label>Chinese New Year</label>
+    <description>Optional holiday (disabled by default). Delivers a "red envelope" of silver scaled gently by colonists and colony wealth, plus a one-day festive mood.</description>
+    <gameQuadrum>Decembary</gameQuadrum>
+    <gameDay>12</gameDay>
+    <realDateType>MovableXml</realDateType>
+    <movableDatesDefName>ChineseNewYearDates</movableDatesDefName>
+    <useComputusFallback>false</useComputusFallback>
+    <defaultEnabled>false</defaultEnabled>
+    <workerClass>DualSeasons.HolidayWorker_ChineseNewYear</workerClass>
+    <summaryKey>DualSeasons_Summary_ChineseNewYear</summaryKey>
+    <sortOrder>100</sortOrder>
+    <iconPath>UI/Icons/Holidays/Holiday_ChineseNewYear</iconPath>
+    <accentColor>(0.95, 0.30, 0.25)</accentColor>
+    <shortLabel>CNY</shortLabel>
+  </DualSeasons.HolidayDef>
+</Defs>

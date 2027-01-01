@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>DualSeasons_Calendar</defName>
+    <label>Dual Seasons</label>
+    <description>View the 60-day Dual Seasons calendar, real-vs-game seasonal temperature blend, and upcoming holidays.</description>
+    <workerClass>DualSeasons.MainButtonWorker_DualSeasons</workerClass>
+    <tabWindowClass>DualSeasons.MainTabWindow_Calendar</tabWindowClass>
+    <iconPath>UI/Icons/CalendarIcon</iconPath>
+    <order>95</order>
+    <minimized>true</minimized>
+    <buttonVisible>true</buttonVisible>
+    <canBeTutorDenied>false</canBeTutorDenied>
+    <validWithoutMap>false</validWithoutMap>
+  </MainButtonDef>
+</Defs>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Dual Seasons</name>
+  <author>2Hard2Carry</author>
+  <packageId>2Hard2Carry.DualSeasons</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>OskarPotocki.VFE.Medieval2</li>
+  </loadAfter>
+  <description>Dual Seasons: Real-World Climate &amp; Holidays
+
+A lightweight, modular mod that blends your real-world calendar and seasons into RimWorld 1.7 with minimal TPS impact:
+
+- Combined Seasons: Stacks or cancels your real-world seasonal curve against the map's in-game season (Double Winter, Double Summer, or Neutralized Seasons). Supports biome-proportional scaling (safe for tropical tiles) or fixed °C offsets, Southern Hemisphere inversion, thermal lag, and manual month override.
+- Synchronized Holidays: 9 active holidays by default (New Year, Valentine's Day, St. Patrick's Day, Easter, April Fools, Summer Solstice, Halloween, Thanksgiving, Christmas) plus optional Chinese New Year. Includes soft runtime support for Anomaly (Shambler Assault on Halloween) and Vanilla Factions Expanded - Medieval / Medieval 2 (Wine on New Year and St. Patrick's Day).
+- 60-Day Calendar Tab: Compact bottom-bar button with an interactive 4x15 quadrum calendar, upcoming holiday list, real-vs-game season status, and detailed holiday cards.
+- Built-in Testing Tools: Simulated real date override, per-holiday test buttons, and celebrated-key reset in Mod Settings.
+
+Only requires Harmony. Safe to add to existing saves.</description>
+</ModMetaData>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <DualSeasons_ModTitle>Dual Seasons</DualSeasons_ModTitle>
+  <DualSeasons_RwDateFormat>{0} de {1}</DualSeasons_RwDateFormat>
+
+  <!-- Ajustes: Temperatura -->
+  <DualSeasons_Settings_ThermalHeader>Temperatura combinada (juego + vida real)</DualSeasons_Settings_ThermalHeader>
+  <DualSeasons_Settings_EnableThermal>Activar temperatura estacional combinada</DualSeasons_Settings_EnableThermal>
+  <DualSeasons_Settings_EnableThermalDesc>Combina la curva estacional de la vida real con la temperatura estacional del mapa. Al desactivarlo, el efecto térmico desaparece al instante.</DualSeasons_Settings_EnableThermalDesc>
+  <DualSeasons_Settings_ThermalProportional>Proporcional al bioma (recomendado)</DualSeasons_Settings_ThermalProportional>
+  <DualSeasons_Settings_ThermalProportionalDesc>Escala el desplazamiento según la amplitud estacional del propio tile para que biomas tropicales no reciban heladas artificiales.</DualSeasons_Settings_ThermalProportionalDesc>
+  <DualSeasons_Settings_ThermalFixed>Grados fijos (°C)</DualSeasons_Settings_ThermalFixed>
+  <DualSeasons_Settings_ThermalFixedDesc>Aplica un desplazamiento máximo fijo de ±°C independientemente de la amplitud del bioma.</DualSeasons_Settings_ThermalFixedDesc>
+  <DualSeasons_Settings_FixedMaxDegrees>Desplazamiento fijo máximo: ±{0} °C</DualSeasons_Settings_FixedMaxDegrees>
+  <DualSeasons_Settings_IntensityMultiplier>Multiplicador de intensidad (k): {0}x</DualSeasons_Settings_IntensityMultiplier>
+  <DualSeasons_Settings_Hemisphere>Hemisferio real</DualSeasons_Settings_Hemisphere>
+  <DualSeasons_Settings_HemisphereNorth>Hemisferio norte (verano en junio–agosto)</DualSeasons_Settings_HemisphereNorth>
+  <DualSeasons_Settings_HemisphereSouth>Hemisferio sur (invierte la curva térmica real)</DualSeasons_Settings_HemisphereSouth>
+  <DualSeasons_Settings_ThermalLag>Aplicar desfase estacional (lag térmico ~4 semanas tras solsticio)</DualSeasons_Settings_ThermalLag>
+  <DualSeasons_Settings_ThermalLagDesc>Desplaza el pico térmico desde el solsticio (21 jun / 21 dic) hasta unas 4 semanas después.</DualSeasons_Settings_ThermalLagDesc>
+  <DualSeasons_Settings_OverrideMonth>Fijar mes real manualmente</DualSeasons_Settings_OverrideMonth>
+  <DualSeasons_Settings_OverrideMonthDesc>Obliga a la curva térmica a usar un mes fijo en lugar del calendario real.</DualSeasons_Settings_OverrideMonthDesc>
+  <DualSeasons_Settings_FixedMonth>Mes real manual: {0}</DualSeasons_Settings_FixedMonth>
+
+  <!-- Ajustes: Festividades -->
+  <DualSeasons_Settings_HolidaysHeader>Eventos festivos sincronizados</DualSeasons_Settings_HolidaysHeader>
+  <DualSeasons_Settings_EnableHolidays>Activar eventos festivos</DualSeasons_Settings_EnableHolidays>
+  <DualSeasons_Settings_EnableHolidaysDesc>Dispara festividades cuando el día del juego coincide con la fecha real (modo estricto o ventana flexible).</DualSeasons_Settings_EnableHolidaysDesc>
+  <DualSeasons_Settings_MatchStrict>Estricto (día exacto del juego + fecha real exacta)</DualSeasons_Settings_MatchStrict>
+  <DualSeasons_Settings_MatchStrictDesc>Solo se activa cuando coinciden exactamente tanto el día fijo de RimWorld como la fecha real.</DualSeasons_Settings_MatchStrictDesc>
+  <DualSeasons_Settings_MatchFlexible>Ventana flexible</DualSeasons_Settings_MatchFlexible>
+  <DualSeasons_Settings_MatchFlexibleDesc>Permite activación dentro de una ventana configurable alrededor de la fecha real y del juego.</DualSeasons_Settings_MatchFlexibleDesc>
+  <DualSeasons_Settings_FlexRealDays>Ventana de fecha real: ±{0} día(s)</DualSeasons_Settings_FlexRealDays>
+  <DualSeasons_Settings_FlexGameDays>Ventana de día del juego: ±{0} día(s)</DualSeasons_Settings_FlexGameDays>
+  <DualSeasons_Settings_MoodRespectsPsychic>El humor festivo respeta sensibilidad psíquica</DualSeasons_Settings_MoodRespectsPsychic>
+  <DualSeasons_Settings_MoodRespectsPsychicDesc>Si está desactivado, todos los colonos reciben el mismo bono festivo sin depender de género ni sensibilidad psíquica.</DualSeasons_Settings_MoodRespectsPsychicDesc>
+  <DualSeasons_Settings_IndividualHolidays>Festividades activas</DualSeasons_Settings_IndividualHolidays>
+  <DualSeasons_Settings_SpecificOptions>Opciones específicas por festividad</DualSeasons_Settings_SpecificOptions>
+  <DualSeasons_Settings_EasterHares>Pascua: añadir un par de liebres salvajes</DualSeasons_Settings_EasterHares>
+  <DualSeasons_Settings_EasterHaresDesc>Genera 2–3 liebres salvajes cerca del borde del mapa junto con el envío de chocolate.</DualSeasons_Settings_EasterHaresDesc>
+  <DualSeasons_Settings_HalloweenFog>Halloween: niebla/ambiente oscuro breve</DualSeasons_Settings_HalloweenFog>
+  <DualSeasons_Settings_HalloweenMultiplier>Halloween (Anomaly): multiplicador de amenaza Shamblers: {0}x</DualSeasons_Settings_HalloweenMultiplier>
+  <DualSeasons_Settings_HalloweenMaxEntities>Halloween (Anomaly): tope máximo de entidades: {0}</DualSeasons_Settings_HalloweenMaxEntities>
+  <DualSeasons_Settings_HalloweenOnlyNoThreats>Halloween: solo si no hay amenazas hostiles activas</DualSeasons_Settings_HalloweenOnlyNoThreats>
+  <DualSeasons_Settings_HalloweenOnlyNoThreatsDesc>Desactivado por defecto (pueden pelearse con otros enemigos). Si lo activas y hay amenaza activa, se aplaza y reintenta cada hora de juego.</DualSeasons_Settings_HalloweenOnlyNoThreatsDesc>
+  <DualSeasons_Settings_HalloweenNoAnomaly>Halloween sin DLC Anomaly:</DualSeasons_Settings_HalloweenNoAnomaly>
+  <DualSeasons_Settings_HalloweenTreat>Dulce (cápsula de chocolate)</DualSeasons_Settings_HalloweenTreat>
+  <DualSeasons_Settings_HalloweenTrick>Broma (niebla y susto inofensivo)</DualSeasons_Settings_HalloweenTrick>
+  <DualSeasons_Settings_ThanksgivingMaxTurkeys>Acción de Gracias: tope máximo de pavos: {0}</DualSeasons_Settings_ThanksgivingMaxTurkeys>
+  <DualSeasons_Settings_ThanksgivingManhunter>Acción de Gracias: Manhunter suave («La venganza de los pavos»)</DualSeasons_Settings_ThanksgivingManhunter>
+  <DualSeasons_Settings_ThanksgivingManhunterDesc>Desactivado por defecto (pavos salvajes tranquilos). Al activarlo llegan ligeramente furiosos.</DualSeasons_Settings_ThanksgivingManhunterDesc>
+  <DualSeasons_Settings_ChristmasMinPerColonist>Navidad: mínimo de regalo por colono: {0}</DualSeasons_Settings_ChristmasMinPerColonist>
+  <DualSeasons_Settings_ChristmasMaxPerColonist>Navidad: máximo de regalo por colono: {0}</DualSeasons_Settings_ChristmasMaxPerColonist>
+  <DualSeasons_Settings_ChristmasMaxTotal>Navidad: presupuesto máximo total: {0}</DualSeasons_Settings_ChristmasMaxTotal>
+  <DualSeasons_Settings_ChristmasNaughtyCoal>Navidad: carbón/acero para rasgos Pirómano o Sed de sangre</DualSeasons_Settings_ChristmasNaughtyCoal>
+  <DualSeasons_Settings_ChristmasNaughtyCoalDesc>Añade un pequeño lote de 5 de acero por cada colono con Pirómano o Sed de sangre.</DualSeasons_Settings_ChristmasNaughtyCoalDesc>
+
+  <!-- Ajustes: Interfaz -->
+  <DualSeasons_Settings_InterfaceHeader>Interfaz</DualSeasons_Settings_InterfaceHeader>
+  <DualSeasons_Settings_ShowCalendarButton>Mostrar botón de calendario en la barra inferior</DualSeasons_Settings_ShowCalendarButton>
+  <DualSeasons_Settings_ShowCalendarButtonDesc>Muestra u oculta el icono de Dual Seasons en la barra de navegación inferior.</DualSeasons_Settings_ShowCalendarButtonDesc>
+
+  <!-- Ajustes: Pruebas / Depuración -->
+  <DualSeasons_Settings_DebugHeader>Herramientas de prueba / depuración</DualSeasons_Settings_DebugHeader>
+  <DualSeasons_Settings_SimulatedDate>Simular fecha real (yyyy-MM-dd):</DualSeasons_Settings_SimulatedDate>
+  <DualSeasons_Settings_ClearDate>Limpiar</DualSeasons_Settings_ClearDate>
+  <DualSeasons_Settings_SimulatedDateInvalid>Formato inválido. Usa yyyy-MM-dd (por ejemplo: 2026-12-25).</DualSeasons_Settings_SimulatedDateInvalid>
+  <DualSeasons_Settings_TestRequiresGame>Carga o inicia una partida para usar los botones de prueba y resetear claves celebradas.</DualSeasons_Settings_TestRequiresGame>
+  <DualSeasons_Settings_ResetCelebrated>Resetear claves ya celebradas en esta partida</DualSeasons_Settings_ResetCelebrated>
+  <DualSeasons_Msg_CelebratedReset>Dual Seasons: se han limpiado las claves de festividades celebradas en esta partida.</DualSeasons_Msg_CelebratedReset>
+  <DualSeasons_Settings_TestButton>Probar evento</DualSeasons_Settings_TestButton>
+  <DualSeasons_Msg_NoActiveMap>No hay ningún mapa activo disponible para probar este evento.</DualSeasons_Msg_NoActiveMap>
+
+  <!-- Etiquetas de estado térmico -->
+  <DualSeasons_ThermalStatus_Disabled>Sistema térmico desactivado</DualSeasons_ThermalStatus_Disabled>
+  <DualSeasons_ThermalStatus_DoubleWinter>Doble invierno</DualSeasons_ThermalStatus_DoubleWinter>
+  <DualSeasons_ThermalStatus_DoubleSummer>Doble verano</DualSeasons_ThermalStatus_DoubleSummer>
+  <DualSeasons_ThermalStatus_Neutralized>Estaciones neutralizadas</DualSeasons_ThermalStatus_Neutralized>
+  <DualSeasons_ThermalStatus_Neutral>Neutral</DualSeasons_ThermalStatus_Neutral>
+
+  <!-- Ventana de calendario -->
+  <DualSeasons_UI_Title>Calendario Dual Seasons</DualSeasons_UI_Title>
+  <DualSeasons_UI_RealDate>Fecha real: {0}</DualSeasons_UI_RealDate>
+  <DualSeasons_UI_SimulatedTag>(simulada)</DualSeasons_UI_SimulatedTag>
+  <DualSeasons_UI_ManualMonthTag>(mes manual: {0})</DualSeasons_UI_ManualMonthTag>
+  <DualSeasons_UI_GameDate>Fecha del juego: {0}</DualSeasons_UI_GameDate>
+  <DualSeasons_UI_RealVsGameSeason>Estación real vs mapa: {0} / {1}</DualSeasons_UI_RealVsGameSeason>
+  <DualSeasons_UI_ThermalOffset>Offset térmico actual: {0}</DualSeasons_UI_ThermalOffset>
+  <DualSeasons_UI_TabCalendar>Calendario 60 días</DualSeasons_UI_TabCalendar>
+  <DualSeasons_UI_TabList>Lista próxima</DualSeasons_UI_TabList>
+  <DualSeasons_UI_ColHoliday>Festividad</DualSeasons_UI_ColHoliday>
+  <DualSeasons_UI_ColGameDay>Día RW (fijo)</DualSeasons_UI_ColGameDay>
+  <DualSeasons_UI_ColRealDate>Fecha real (este año)</DualSeasons_UI_ColRealDate>
+  <DualSeasons_UI_ColStatus>Estado</DualSeasons_UI_ColStatus>
+  <DualSeasons_UI_Status_Upcoming>Próximo</DualSeasons_UI_Status_Upcoming>
+  <DualSeasons_UI_Status_InWindow>En ventana</DualSeasons_UI_Status_InWindow>
+  <DualSeasons_UI_Status_Celebrated>Ya celebrado</DualSeasons_UI_Status_Celebrated>
+  <DualSeasons_UI_Status_Deferred>Aplazado por amenaza</DualSeasons_UI_Status_Deferred>
+  <DualSeasons_UI_Status_Disabled>Desactivado</DualSeasons_UI_Status_Disabled>
+  <DualSeasons_UI_Status_OutOfXml>Año fuera de XML</DualSeasons_UI_Status_OutOfXml>
+  <DualSeasons_UI_OutOfXmlShort>Fuera de XML</DualSeasons_UI_OutOfXmlShort>
+  <DualSeasons_UI_DetailHint>Selecciona una festividad arriba para ver sus detalles.</DualSeasons_UI_DetailHint>
+  <DualSeasons_UI_DetailRwDay>Día RW fijo: {0}</DualSeasons_UI_DetailRwDay>
+  <DualSeasons_UI_DetailRealDate>Fecha real: {0}</DualSeasons_UI_DetailRealDate>
+  <DualSeasons_UI_DetailStatus>Estado: {0}</DualSeasons_UI_DetailStatus>
+  <DualSeasons_UI_NoActiveMap>Abre un mapa de colonia para consultar Dual Seasons.</DualSeasons_UI_NoActiveMap>
+  <DualSeasons_UI_TodayMarker>Hoy</DualSeasons_UI_TodayMarker>
+
+  <!-- Resúmenes de festividades -->
+  <DualSeasons_Summary_NewYear>Envía 1 bebida festiva por colono (vino VFE si está activo; si no, cerveza) en cápsulas agrupadas y humor festivo de 1 día.</DualSeasons_Summary_NewYear>
+  <DualSeasons_Summary_Valentines>Envía chocolate por colono (extra para parejas, prometidos y cónyuges) y humor festivo de 1 día.</DualSeasons_Summary_Valentines>
+  <DualSeasons_Summary_StPatricks>Llega un único comerciante amistoso vestido de verde con mucha cerveza (y vino VFE si está cargado). Fallback de cerveza si no hay facción amistosa.</DualSeasons_Summary_StPatricks>
+  <DualSeasons_Summary_Easter>Envía 1 chocolate por colono en cápsulas agrupadas, con opción de añadir un par de liebres salvajes cerca del borde.</DualSeasons_Summary_Easter>
+  <DualSeasons_Summary_AprilFools>Envía una alarma real ThreatBig de asalto masivo sin generar ningún enemigo; se resuelve 2–4 horas de juego después.</DualSeasons_Summary_AprilFools>
+  <DualSeasons_Summary_SummerSolstice>Otorga un efecto festivo estival de humor durante 1 día a toda la colonia.</DualSeasons_Summary_SummerSolstice>
+  <DualSeasons_Summary_Halloween>Niebla inquietante opcional. Con Anomaly, asalto de Shamblers escalado y con tope de entidades. Sin Anomaly, dulce o broma configurable.</DualSeasons_Summary_Halloween>
+  <DualSeasons_Summary_Thanksgiving>Aparece una manada de pavos escalada por colonos (con tope). Salvajes tranquilos por defecto o opción manhunter suave.</DualSeasons_Summary_Thanksgiving>
+  <DualSeasons_Summary_Christmas>Regalos útiles con presupuesto del 1 % de la riqueza total (con límites mín/máx), carbón/acero opcional para Pirómanos/Sed de sangre y humor festivo de 1 día.</DualSeasons_Summary_Christmas>
+  <DualSeasons_Summary_ChineseNewYear>Opcional (desactivado por defecto). Sobre rojo de plata escalado ligeramente por colonos y riqueza, más humor festivo de 1 día.</DualSeasons_Summary_ChineseNewYear>
+
+  <!-- Cartas de eventos -->
+  <DualSeasons_Letter_NewYear_Label>¡Feliz Año Nuevo!</DualSeasons_Letter_NewYear_Label>
+  <DualSeasons_Letter_NewYear_Text>Ha llegado una cápsula festiva con {0} botellas de {1} para brindar por el nuevo año real. Todos sienten el espíritu festivo durante un día.</DualSeasons_Letter_NewYear_Text>
+  <DualSeasons_Letter_NewYear_Edge>No había cielo abierto para cápsulas, así que {0} botellas de {1} se dejaron de forma segura cerca del borde del mapa. Todos sienten el espíritu festivo durante un día.</DualSeasons_Letter_NewYear_Edge>
+
+  <DualSeasons_Letter_Valentines_Label>San Valentín</DualSeasons_Letter_Valentines_Label>
+  <DualSeasons_Letter_Valentines_Text>Una cápsula dulce entregó {0} de chocolate para tus colonos (con un extra para parejas). Un cálido ánimo festivo envuelve la colonia durante un día.</DualSeasons_Letter_Valentines_Text>
+  <DualSeasons_Letter_Valentines_Edge>No había cielo abierto, así que {0} de chocolate se dejó de forma segura cerca del borde del mapa. Un cálido ánimo festivo envuelve la colonia durante un día.</DualSeasons_Letter_Valentines_Edge>
+
+  <DualSeasons_Letter_StPatricks_Label>Comerciante de San Patricio</DualSeasons_Letter_StPatricks_Label>
+  <DualSeasons_Letter_StPatricks_Text>{0} de {1} ha llegado en solitario vistiendo verde festivo, trayendo barriles de cerveza (y buen vino si está disponible) para comerciar con tu colonia.</DualSeasons_Letter_StPatricks_Text>
+  <DualSeasons_Letter_StPatricks_FallbackLabel>Regalo de San Patricio</DualSeasons_Letter_StPatricks_FallbackLabel>
+  <DualSeasons_Letter_StPatricks_FallbackText>No había ninguna facción amistosa disponible para enviar un comerciante hoy, así que ha llegado una pequeña cápsula de cerveza en su lugar. ¡Salud!</DualSeasons_Letter_StPatricks_FallbackText>
+
+  <DualSeasons_Letter_Easter_Label>Dulces de Pascua</DualSeasons_Letter_Easter_Label>
+  <DualSeasons_Letter_Easter_Text>¡Una cápsula con {0} de chocolate ha aterrizado cerca de tu colonia por Pascua!</DualSeasons_Letter_Easter_Text>
+  <DualSeasons_Letter_Easter_Edge>Sin cielo abierto disponible, {0} de chocolate de Pascua se dejó de forma segura cerca del borde del mapa.</DualSeasons_Letter_Easter_Edge>
+  <DualSeasons_Letter_Easter_HaresText>Una cápsula con {0} de chocolate aterrizó cerca de tu colonia y {1} liebres salvajes curiosas entraron saltando al mapa.</DualSeasons_Letter_Easter_HaresText>
+  <DualSeasons_Letter_Easter_HaresEdge>{0} de chocolate de Pascua se dejó cerca del borde del mapa y {1} liebres salvajes curiosas entraron saltando al mapa.</DualSeasons_Letter_Easter_HaresEdge>
+
+  <DualSeasons_Letter_AprilFools_AlarmLabel>¡Asalto masivo inminente!</DualSeasons_Letter_AprilFools_AlarmLabel>
+  <DualSeasons_Letter_AprilFools_AlarmText>¡Los sensores acaban de detectar una fuerza enorme y superdestructiva preparándose para atacar tu colonia! ¡Prepara todas tus defensas de inmediato!</DualSeasons_Letter_AprilFools_AlarmText>
+  <DualSeasons_Letter_AprilFools_ResolvedLabel>Falsa alarma — ¡April Fools!</DualSeasons_Letter_AprilFools_ResolvedLabel>
+  <DualSeasons_Letter_AprilFools_ResolvedText>Evento resuelto: se cansaron de esperar y se fueron.</DualSeasons_Letter_AprilFools_ResolvedText>
+
+  <DualSeasons_Letter_SummerSolstice_Label>Solsticio de verano</DualSeasons_Letter_SummerSolstice_Label>
+  <DualSeasons_Letter_SummerSolstice_Text>El día más largo del año real trae calidez y optimismo. Todos los colonos disfrutan de un bono de humor festivo durante un día.</DualSeasons_Letter_SummerSolstice_Text>
+
+  <DualSeasons_Letter_Halloween_ShamblersLabel>Halloween: ¡Asalto de Shamblers!</DualSeasons_Letter_Halloween_ShamblersLabel>
+  <DualSeasons_Letter_Halloween_ShamblersText>Un frío inquietante recorre la colonia mientras {0} cadáveres tambaleantes surgen de la niebla para celebrar Halloween por las malas.</DualSeasons_Letter_Halloween_ShamblersText>
+  <DualSeasons_Letter_Halloween_TreatLabel>Halloween: ¡Truco o trato!</DualSeasons_Letter_Halloween_TreatLabel>
+  <DualSeasons_Letter_Halloween_TreatText>Una cápsula festiva de Halloween entregó {0} de chocolate a la colonia. ¡Feliz Halloween!</DualSeasons_Letter_Halloween_TreatText>
+  <DualSeasons_Letter_Halloween_TreatEdge>Sin cielo abierto disponible, {0} de chocolate de Halloween se dejó de forma segura cerca del borde del mapa. ¡Feliz Halloween!</DualSeasons_Letter_Halloween_TreatEdge>
+  <DualSeasons_Letter_Halloween_TrickLabel>Halloween: ¡Broma tenebrosa!</DualSeasons_Letter_Halloween_TrickLabel>
+  <DualSeasons_Letter_Halloween_TrickText>Susurros extraños resuenan entre la niebla esta noche... No ataca nada, aunque todos se sienten observados. ¡Feliz Halloween!</DualSeasons_Letter_Halloween_TrickText>
+
+  <DualSeasons_Letter_Thanksgiving_Label>Pavos de Acción de Gracias</DualSeasons_Letter_Thanksgiving_Label>
+  <DualSeasons_Letter_Thanksgiving_Text>¡Una manada de {0} pavos salvajes ha llegado a la zona justo a tiempo para Acción de Gracias!</DualSeasons_Letter_Thanksgiving_Text>
+  <DualSeasons_Letter_Thanksgiving_RevengeLabel>¡La venganza de los pavos!</DualSeasons_Letter_Thanksgiving_RevengeLabel>
+  <DualSeasons_Letter_Thanksgiving_RevengeText>¡Una manada furiosa de {0} pavos ha llegado buscando revancha antes de la cena de Acción de Gracias!</DualSeasons_Letter_Thanksgiving_RevengeText>
+
+  <DualSeasons_Letter_Christmas_Label>¡Feliz Navidad!</DualSeasons_Letter_Christmas_Label>
+  <DualSeasons_Letter_Christmas_Text>¡Han llegado cápsulas de regalos con suministros útiles por valor aproximado de {0} de plata! Todos disfrutan de humor festivo durante un día.</DualSeasons_Letter_Christmas_Text>
+  <DualSeasons_Letter_Christmas_Edge>No había cielo abierto, así que los regalos de Navidad (valor aproximado: {0} de plata) se dejaron cerca del borde del mapa. Todos disfrutan de humor festivo durante un día.</DualSeasons_Letter_Christmas_Edge>
+  <DualSeasons_Letter_Christmas_CoalText>Han llegado cápsulas de regalos útiles (valor aprox.: {0} de plata) y además un poco de «carbón» (acero) para {1} colono(s) travieso(s). Todos disfrutan de humor festivo durante un día.</DualSeasons_Letter_Christmas_CoalText>
+  <DualSeasons_Letter_Christmas_CoalEdge>Los regalos de Navidad (valor aprox.: {0} de plata) se dejaron cerca del borde del mapa, junto con «carbón» (acero) para {1} colono(s) travieso(s). Todos disfrutan de humor festivo durante un día.</DualSeasons_Letter_Christmas_CoalEdge>
+
+  <DualSeasons_Letter_ChineseNewYear_Label>¡Feliz Año Nuevo Chino!</DualSeasons_Letter_ChineseNewYear_Label>
+  <DualSeasons_Letter_ChineseNewYear_Text>Una cápsula «sobre rojo» entregó {0} de plata para atraer prosperidad en el nuevo año. Todos disfrutan de humor festivo durante un día.</DualSeasons_Letter_ChineseNewYear_Text>
+  <DualSeasons_Letter_ChineseNewYear_Edge>Sin cielo abierto disponible, el sobre rojo con {0} de plata se dejó cerca del borde del mapa. Todos disfrutan de humor festivo durante un día.</DualSeasons_Letter_ChineseNewYear_Edge>
+</LanguageData>
