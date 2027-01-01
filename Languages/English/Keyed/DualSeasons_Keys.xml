@@ -111,7 +111,7 @@
   <DualSeasons_Summary_Valentines>Drops chocolate for every colonist (extra for lovers, fiancés, and spouses) plus a 1-day festive mood.</DualSeasons_Summary_Valentines>
   <DualSeasons_Summary_StPatricks>A solo friendly brewer in green arrives with lots of beer (and VFE wine if loaded). Falls back to a beer drop if no friendly faction exists.</DualSeasons_Summary_StPatricks>
   <DualSeasons_Summary_Easter>Drops 1 chocolate per colonist in grouped pods, with an optional pair of wild hares hopping in near the map edge.</DualSeasons_Summary_Easter>
-  <DualSeasons_Summary_AprilFools>Fires a real ThreatBig alarm about a massive incoming raid with zero spawned enemies, resolving 2–4 in-game hours later.</DualSeasons_Summary_AprilFools>
+  <DualSeasons_Summary_AprilFools>?</DualSeasons_Summary_AprilFools>
   <DualSeasons_Summary_SummerSolstice>Grants a bright 1-day festive mood boost across the colony.</DualSeasons_Summary_SummerSolstice>
   <DualSeasons_Summary_Halloween>Brings eerie fog. With Anomaly, launches a capped Shambler assault scaled to threat points. Without Anomaly, runs Treat or Trick.</DualSeasons_Summary_Halloween>
   <DualSeasons_Summary_Thanksgiving>Spawns a flock of turkeys scaled by colonist count (with cap). Calm wild birds by default or mild manhunter option.</DualSeasons_Summary_Thanksgiving>
@@ -138,10 +138,22 @@
   <DualSeasons_Letter_Easter_HaresText>A pod carrying {0} chocolate landed near your colony, and {1} curious wild hares hopped onto the map!</DualSeasons_Letter_Easter_HaresText>
   <DualSeasons_Letter_Easter_HaresEdge>{0} Easter chocolate was placed safely near the map edge, and {1} curious wild hares hopped onto the map!</DualSeasons_Letter_Easter_HaresEdge>
 
+  <DualSeasons_AprilFools_DefaultColonyName>your colony</DualSeasons_AprilFools_DefaultColonyName>
+  <DualSeasons_AprilFools_FallbackUnit_Raider>raider</DualSeasons_AprilFools_FallbackUnit_Raider>
+  <DualSeasons_AprilFools_FallbackUnit_Gunner>gunner</DualSeasons_AprilFools_FallbackUnit_Gunner>
+  <DualSeasons_AprilFools_FallbackUnit_Grenadier>grenadier</DualSeasons_AprilFools_FallbackUnit_Grenadier>
   <DualSeasons_Letter_AprilFools_AlarmLabel>Massive Raid Imminent!</DualSeasons_Letter_AprilFools_AlarmLabel>
-  <DualSeasons_Letter_AprilFools_AlarmText>Long-range sensors just detected an overwhelming, super-destructive force converging on your colony! Prepare all defenses immediately!</DualSeasons_Letter_AprilFools_AlarmText>
-  <DualSeasons_Letter_AprilFools_ResolvedLabel>False Alarm — April Fools!</DualSeasons_Letter_AprilFools_ResolvedLabel>
-  <DualSeasons_Letter_AprilFools_ResolvedText>Event resolved: they got tired of waiting and left.</DualSeasons_Letter_AprilFools_ResolvedText>
+  <DualSeasons_Letter_AprilFools_AlarmText>Long-range sensors have intercepted an independent hostile assault force converging on your colony at {0}.\n\nEstimated hostile composition:\n{1}\n\nPrepare all defenses immediately!</DualSeasons_Letter_AprilFools_AlarmText>
+  <DualSeasons_Letter_AprilFools_AlarmText_Faction>Long-range sensors have intercepted an incoming assault force from {0}, converging on your colony at {1}.\n\nEstimated hostile composition:\n{2}\n\nPrepare all defenses immediately!</DualSeasons_Letter_AprilFools_AlarmText_Faction>
+  <DualSeasons_Letter_AprilFools_ResolvedLabel>False Alarm — April Fools</DualSeasons_Letter_AprilFools_ResolvedLabel>
+  <DualSeasons_Letter_AprilFools_ResolvedText>The incoming independent assault force ({1}) has vanished from long-range sensors near {0}.\n\nCross-referencing the telemetry suggests they took one look at your defenses, got tired of waiting, and turned around. Stand down—and check the calendar.\n\nHappy April Fools!</DualSeasons_Letter_AprilFools_ResolvedText>
+  <DualSeasons_Letter_AprilFools_ResolvedText_Faction>The incoming {0} assault force ({2}) has vanished from long-range sensors near {1}.\n\nCross-referencing the telemetry suggests they took one look at your defenses, got tired of waiting, and turned around. Stand down—and check the calendar.\n\nHappy April Fools!</DualSeasons_Letter_AprilFools_ResolvedText_Faction>
+  <DualSeasons_Quest_AprilFools_Title>Imminent Hostile Assault</DualSeasons_Quest_AprilFools_Title>
+  <DualSeasons_Quest_AprilFools_Title_Faction>{0}'s Imminent Assault</DualSeasons_Quest_AprilFools_Title_Faction>
+  <DualSeasons_Quest_AprilFools_Desc>Long-range sensors report that an independent hostile group has assembled a major assault force heading directly toward your colony at {0}.\n\nThey are expected to attack with:\n{1}\n\nPrepare your defenses before arrival.</DualSeasons_Quest_AprilFools_Desc>
+  <DualSeasons_Quest_AprilFools_Desc_Faction>Long-range sensors report that {0} has assembled a major assault force heading directly toward your colony at {1}.\n\nThey are expected to attack with:\n{2}\n\nPrepare your defenses before arrival.</DualSeasons_Quest_AprilFools_Desc_Faction>
+  <DualSeasons_Quest_AprilFools_ExpiryInfo>Estimated arrival in {0}</DualSeasons_Quest_AprilFools_ExpiryInfo>
+  <DualSeasons_Quest_AprilFools_ExpiryInfoTip>Estimated arrival on {0}</DualSeasons_Quest_AprilFools_ExpiryInfoTip>
 
   <DualSeasons_Letter_SummerSolstice_Label>Summer Solstice</DualSeasons_Letter_SummerSolstice_Label>
   <DualSeasons_Letter_SummerSolstice_Text>The brightest day of the real-world year brings renewed warmth and optimism. Every colonist gains a festive mood bonus for a day.</DualSeasons_Letter_SummerSolstice_Text>

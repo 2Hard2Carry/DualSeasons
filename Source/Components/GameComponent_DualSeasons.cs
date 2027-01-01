@@ -13,6 +13,13 @@ namespace DualSeasons
 
         private HashSet<string> celebratedKeys = new HashSet<string>();
         private int aprilFoolsResolveTick = -1;
+        private Quest aprilFoolsDecoyQuest;
+        private string pendingAprilFoolsComposition;
+        private string pendingAprilFoolsColonyName;
+        private int pendingAprilFoolsTotalCount;
+        private Faction pendingAprilFoolsFaction;
+        private int legacyAprilFoolsEnemyCount;
+        private int legacyAprilFoolsPoints;
         private HashSet<string> deferredHolidayDefNames = new HashSet<string>();
 
         private int lastCheckedGameDay = -1;
@@ -29,7 +36,46 @@ namespace DualSeasons
             base.ExposeData();
             Scribe_Collections.Look(ref celebratedKeys, "celebratedKeys", LookMode.Value);
             Scribe_Values.Look(ref aprilFoolsResolveTick, "aprilFoolsResolveTick", -1);
+            Scribe_References.Look(ref aprilFoolsDecoyQuest, "aprilFoolsDecoyQuest");
+            Scribe_Values.Look(ref pendingAprilFoolsComposition, "pendingAprilFoolsComposition");
+            Scribe_Values.Look(ref pendingAprilFoolsColonyName, "pendingAprilFoolsColonyName");
+            Scribe_Values.Look(ref pendingAprilFoolsTotalCount, "pendingAprilFoolsTotalCount", 0);
+            Scribe_References.Look(ref pendingAprilFoolsFaction, "pendingAprilFoolsFaction");
             Scribe_Collections.Look(ref deferredHolidayDefNames, "deferredHolidayDefNames", LookMode.Value);
+
+            if (Scribe.mode == LoadSaveMode.LoadingVars)
+            {
+                Scribe_Values.Look(ref legacyAprilFoolsEnemyCount, "pendingAprilFoolsEnemyCount", 0);
+                Scribe_Values.Look(ref legacyAprilFoolsPoints, "pendingAprilFoolsPoints", 0);
+            }
+            else if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                if (aprilFoolsResolveTick > 0 && string.IsNullOrEmpty(pendingAprilFoolsComposition))
+                {
+                    if (pendingAprilFoolsTotalCount <= 0 && legacyAprilFoolsEnemyCount > 0)
+                    {
+                        pendingAprilFoolsTotalCount = legacyAprilFoolsEnemyCount;
+                    }
+
+                    pendingAprilFoolsComposition = HolidayWorker_AprilFools.BuildLegacyFallbackComposition(
+                        pendingAprilFoolsFaction,
+                        pendingAprilFoolsTotalCount,
+                        legacyAprilFoolsPoints,
+                        out int migratedTotal);
+                    if (migratedTotal > 0)
+                    {
+                        pendingAprilFoolsTotalCount = migratedTotal;
+                    }
+                }
+
+                if (aprilFoolsResolveTick > 0 && string.IsNullOrEmpty(pendingAprilFoolsColonyName))
+                {
+                    pendingAprilFoolsColonyName = HolidayWorker_AprilFools.ResolveTargetColonyName(Find.AnyPlayerHomeMap);
+                }
+
+                legacyAprilFoolsEnemyCount = 0;
+                legacyAprilFoolsPoints = 0;
+            }
 
             if (celebratedKeys == null)
             {
@@ -76,8 +122,23 @@ namespace DualSeasons
             // Persisted April Fools resolution (lightweight integer compare)
             if (aprilFoolsResolveTick > 0 && ticks >= aprilFoolsResolveTick)
             {
+                Quest pendingQuest = aprilFoolsDecoyQuest;
+                string resolvedComposition = pendingAprilFoolsComposition;
+                string resolvedColonyName = pendingAprilFoolsColonyName;
+                int resolvedTotalCount = pendingAprilFoolsTotalCount;
+                Faction resolvedFaction = pendingAprilFoolsFaction;
                 aprilFoolsResolveTick = -1;
-                HolidayWorker_AprilFools.SendResolutionLetter();
+                aprilFoolsDecoyQuest = null;
+                pendingAprilFoolsComposition = null;
+                pendingAprilFoolsColonyName = null;
+                pendingAprilFoolsTotalCount = 0;
+                pendingAprilFoolsFaction = null;
+                HolidayWorker_AprilFools.EndDecoyQuestSilently(pendingQuest);
+                HolidayWorker_AprilFools.SendResolutionLetter(
+                    resolvedComposition,
+                    resolvedColonyName,
+                    resolvedTotalCount,
+                    resolvedFaction);
             }
 
             if (ticks >= nextDayCheckTick)
@@ -354,11 +415,57 @@ namespace DualSeasons
         {
             celebratedKeys.Clear();
             deferredHolidayDefNames.Clear();
+            lastCheckedGameDay = -1;
         }
 
-        public void ScheduleAprilFoolsResolution(int resolveTick)
+        public int ClearCelebratedKeysForYear(int realYear)
         {
+            string suffix = "_" + realYear;
+            int removed = celebratedKeys.RemoveWhere(k => k != null && k.EndsWith(suffix, StringComparison.Ordinal));
+            deferredHolidayDefNames.Clear();
+            lastCheckedGameDay = -1;
+            return removed;
+        }
+
+        public void ScheduleAprilFoolsResolution(
+            int resolveTick,
+            Quest decoyQuest = null,
+            string composition = null,
+            string colonyName = null,
+            int totalCount = 0,
+            Faction chosenFaction = null)
+        {
+            if (aprilFoolsDecoyQuest != null && aprilFoolsDecoyQuest != decoyQuest)
+            {
+                HolidayWorker_AprilFools.EndDecoyQuestSilently(aprilFoolsDecoyQuest);
+            }
+
             aprilFoolsResolveTick = resolveTick;
+            aprilFoolsDecoyQuest = decoyQuest;
+            pendingAprilFoolsComposition = composition;
+            pendingAprilFoolsColonyName = colonyName;
+            pendingAprilFoolsTotalCount = totalCount;
+            pendingAprilFoolsFaction = chosenFaction;
+            legacyAprilFoolsEnemyCount = 0;
+            legacyAprilFoolsPoints = 0;
+        }
+
+        public void EndActiveAprilFoolsDecoyQuest()
+        {
+            if (aprilFoolsDecoyQuest != null)
+            {
+                Quest oldQuest = aprilFoolsDecoyQuest;
+                aprilFoolsDecoyQuest = null;
+                HolidayWorker_AprilFools.EndDecoyQuestSilently(oldQuest);
+            }
+
+            aprilFoolsResolveTick = -1;
+            pendingAprilFoolsComposition = null;
+            pendingAprilFoolsColonyName = null;
+            pendingAprilFoolsTotalCount = 0;
+            pendingAprilFoolsFaction = null;
+            legacyAprilFoolsEnemyCount = 0;
+            legacyAprilFoolsPoints = 0;
         }
     }
 }

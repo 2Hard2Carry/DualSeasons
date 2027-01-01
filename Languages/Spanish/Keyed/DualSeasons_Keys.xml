@@ -111,7 +111,7 @@
   <DualSeasons_Summary_Valentines>Envía chocolate por colono (extra para parejas, prometidos y cónyuges) y humor festivo de 1 día.</DualSeasons_Summary_Valentines>
   <DualSeasons_Summary_StPatricks>Llega un único comerciante amistoso vestido de verde con mucha cerveza (y vino VFE si está cargado). Fallback de cerveza si no hay facción amistosa.</DualSeasons_Summary_StPatricks>
   <DualSeasons_Summary_Easter>Envía 1 chocolate por colono en cápsulas agrupadas, con opción de añadir un par de liebres salvajes cerca del borde.</DualSeasons_Summary_Easter>
-  <DualSeasons_Summary_AprilFools>Envía una alarma real ThreatBig de asalto masivo sin generar ningún enemigo; se resuelve 2–4 horas de juego después.</DualSeasons_Summary_AprilFools>
+  <DualSeasons_Summary_AprilFools>?</DualSeasons_Summary_AprilFools>
   <DualSeasons_Summary_SummerSolstice>Otorga un efecto festivo estival de humor durante 1 día a toda la colonia.</DualSeasons_Summary_SummerSolstice>
   <DualSeasons_Summary_Halloween>Niebla inquietante opcional. Con Anomaly, asalto de Shamblers escalado y con tope de entidades. Sin Anomaly, dulce o broma configurable.</DualSeasons_Summary_Halloween>
   <DualSeasons_Summary_Thanksgiving>Aparece una manada de pavos escalada por colonos (con tope). Salvajes tranquilos por defecto o opción manhunter suave.</DualSeasons_Summary_Thanksgiving>
@@ -138,10 +138,22 @@
   <DualSeasons_Letter_Easter_HaresText>Una cápsula con {0} de chocolate aterrizó cerca de tu colonia y {1} liebres salvajes curiosas entraron saltando al mapa.</DualSeasons_Letter_Easter_HaresText>
   <DualSeasons_Letter_Easter_HaresEdge>{0} de chocolate de Pascua se dejó cerca del borde del mapa y {1} liebres salvajes curiosas entraron saltando al mapa.</DualSeasons_Letter_Easter_HaresEdge>
 
+  <DualSeasons_AprilFools_DefaultColonyName>tu colonia</DualSeasons_AprilFools_DefaultColonyName>
+  <DualSeasons_AprilFools_FallbackUnit_Raider>asaltante</DualSeasons_AprilFools_FallbackUnit_Raider>
+  <DualSeasons_AprilFools_FallbackUnit_Gunner>tirador</DualSeasons_AprilFools_FallbackUnit_Gunner>
+  <DualSeasons_AprilFools_FallbackUnit_Grenadier>granadero</DualSeasons_AprilFools_FallbackUnit_Grenadier>
   <DualSeasons_Letter_AprilFools_AlarmLabel>¡Asalto masivo inminente!</DualSeasons_Letter_AprilFools_AlarmLabel>
-  <DualSeasons_Letter_AprilFools_AlarmText>¡Los sensores acaban de detectar una fuerza enorme y superdestructiva preparándose para atacar tu colonia! ¡Prepara todas tus defensas de inmediato!</DualSeasons_Letter_AprilFools_AlarmText>
+  <DualSeasons_Letter_AprilFools_AlarmText>Los sensores de largo alcance han interceptado un grupo hostil independiente dirigiéndose a tu colonia en {0}.\n\nComposición hostil estimada:\n{1}\n\n¡Prepara todas las defensas de inmediato!</DualSeasons_Letter_AprilFools_AlarmText>
+  <DualSeasons_Letter_AprilFools_AlarmText_Faction>Los sensores de largo alcance han interceptado una fuerza de asalto de {0} dirigiéndose a tu colonia en {1}.\n\nComposición hostil estimada:\n{2}\n\n¡Prepara todas las defensas de inmediato!</DualSeasons_Letter_AprilFools_AlarmText_Faction>
   <DualSeasons_Letter_AprilFools_ResolvedLabel>Falsa alarma — ¡April Fools!</DualSeasons_Letter_AprilFools_ResolvedLabel>
-  <DualSeasons_Letter_AprilFools_ResolvedText>Evento resuelto: se cansaron de esperar y se fueron.</DualSeasons_Letter_AprilFools_ResolvedText>
+  <DualSeasons_Letter_AprilFools_ResolvedText>El supuesto grupo hostil independiente ({1}) ha desaparecido de los sensores de largo alcance cerca de {0}.\n\nAl cruzar la telemetría, parece que echaron un vistazo a tus defensas, se cansaron de esperar y dieron media vuelta. Baja la alerta y mira el calendario.\n\n¡Feliz April Fools!</DualSeasons_Letter_AprilFools_ResolvedText>
+  <DualSeasons_Letter_AprilFools_ResolvedText_Faction>La supuesta fuerza de asalto de {0} ({2}) ha desaparecido de los sensores de largo alcance cerca de {1}.\n\nAl cruzar la telemetría, parece que echaron un vistazo a tus defensas, se cansaron de esperar y dieron media vuelta. Baja la alerta y mira el calendario.\n\n¡Feliz April Fools!</DualSeasons_Letter_AprilFools_ResolvedText_Faction>
+  <DualSeasons_Quest_AprilFools_Title>Asalto hostil inminente</DualSeasons_Quest_AprilFools_Title>
+  <DualSeasons_Quest_AprilFools_Title_Faction>Asalto inminente de {0}</DualSeasons_Quest_AprilFools_Title_Faction>
+  <DualSeasons_Quest_AprilFools_Desc>Los sensores de largo alcance informan de que un grupo hostil independiente ha reunido una fuerza de asalto importante que se dirige directamente a tu colonia en {0}.\n\nSe espera que ataquen con:\n{1}\n\nPrepara tus defensas antes de su llegada.</DualSeasons_Quest_AprilFools_Desc>
+  <DualSeasons_Quest_AprilFools_Desc_Faction>Los sensores de largo alcance informan de que {0} ha reunido una fuerza de asalto importante que se dirige directamente a tu colonia en {1}.\n\nSe espera que ataquen con:\n{2}\n\nPrepara tus defensas antes de su llegada.</DualSeasons_Quest_AprilFools_Desc_Faction>
+  <DualSeasons_Quest_AprilFools_ExpiryInfo>Llegada estimada en {0}</DualSeasons_Quest_AprilFools_ExpiryInfo>
+  <DualSeasons_Quest_AprilFools_ExpiryInfoTip>Llegada estimada el {0}</DualSeasons_Quest_AprilFools_ExpiryInfoTip>
 
   <DualSeasons_Letter_SummerSolstice_Label>Solsticio de verano</DualSeasons_Letter_SummerSolstice_Label>
   <DualSeasons_Letter_SummerSolstice_Text>El día más largo del año real trae calidez y optimismo. Todos los colonos disfrutan de un bono de humor festivo durante un día.</DualSeasons_Letter_SummerSolstice_Text>

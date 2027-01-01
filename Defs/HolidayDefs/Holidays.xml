@@ -76,11 +76,13 @@
     <shortLabel>EAS</shortLabel>
   </DualSeasons.HolidayDef>
 
-  <!-- 5. April Fools (04-01 | 6 Aprimay) -->
+  <!-- 5. April Fools (04-01 | 6 Aprimay)
+       Maintainer note: Triggers a harmless ThreatBig alarm paired with a ~12h decoy active quest,
+       then silently ends the quest and sends the reveal letter 4–8 in-game hours later. -->
   <DualSeasons.HolidayDef>
     <defName>Holiday_AprilFools</defName>
     <label>April Fools</label>
-    <description>Triggers a dramatic red threat alarm warning of an enormous imminent raid, spawning zero enemies. A few hours later, a follow-up letter reveals they got tired of waiting and left.</description>
+    <description>?</description>
     <gameQuadrum>Aprimay</gameQuadrum>
     <gameDay>6</gameDay>
     <realDateType>Fixed</realDateType>

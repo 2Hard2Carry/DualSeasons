@@ -11,6 +11,7 @@ namespace DualSeasons
         public static ThoughtDef DualSeasons_FestiveMood_Psychic;
         public static TraderKindDef DualSeasons_StPatricksTrader;
         public static MainButtonDef DualSeasons_Calendar;
+        public static QuestScriptDef DualSeasons_AprilFoolsDecoy;
 
         static DualSeasonsDefOf()
         {

@@ -17,7 +17,10 @@ namespace DualSeasons
             {
                 // Safe fallback: no friendly active faction exists on this world.
                 List<Thing> fallbackBeer = MakeStacks(ThingDefOf.Beer, 12);
-                DropPodHelper.DropGroupedThingsSafely(map, fallbackBeer, out IntVec3 dropSpot, out _);
+                DropPodHelper.DropGroupedThingsSafely(map, fallbackBeer, out IntVec3 dropSpot, out bool usedEdge);
+                Log.Message(
+                    "[DualSeasons] St. Patrick's Day branch: beer drop-pod fallback (no friendly humanlike faction found; " +
+                    "12 beer, usedEdge=" + usedEdge + ", spot=" + dropSpot + ", isDebugTest=" + isDebugTest + ").");
                 SendStandardLetter(
                     "DualSeasons_Letter_StPatricks_FallbackLabel".Translate(),
                     "DualSeasons_Letter_StPatricks_FallbackText".Translate(),
@@ -60,6 +63,11 @@ namespace DualSeasons
                 new LordJob_TradeWithColony(faction, chillSpot),
                 map,
                 new List<Pawn> { brewer });
+
+            Log.Message(
+                "[DualSeasons] St. Patrick's Day branch: friendly green brewer arrival (" +
+                brewer.LabelShortCap + " from " + faction.Name + ", entryCell=" + entryCell +
+                ", isDebugTest=" + isDebugTest + ").");
 
             SendStandardLetter(
                 "DualSeasons_Letter_StPatricks_Label".Translate(),

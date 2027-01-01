@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <QuestScriptDef>
+    <defName>DualSeasons_AprilFoolsDecoy</defName>
+    <autoAccept>true</autoAccept>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <randomlySelectable>false</randomlySelectable>
+    <isRootSpecial>true</isRootSpecial>
+    <hideInvolvedFactionsInfo>true</hideInvolvedFactionsInfo>
+    <sendAvailableLetter>false</sendAvailableLetter>
+    <everAcceptableInSpace>true</everAcceptableInSpace>
+    <canOccurOnAllPlanetLayers>true</canOccurOnAllPlanetLayers>
+    <defaultChallengeRating>3</defaultChallengeRating>
+    <root Class="DualSeasons.QuestNode_AprilFoolsDecoy" />
+  </QuestScriptDef>
+</Defs>
